@@ -1,0 +1,146 @@
+#:kivy 2.0.0
+
+<borde>:
+    size_hint_y: 0.2   # Header superior del 20%
+    size_hint_x: 1     # Ancho completo
+    canvas:
+        Color:
+            rgba: 0.1, 0.3, 0.6, 1  # Azul oscuro como los botones de la imagen
+        Rectangle:
+            size: self.size
+            pos: self.pos
+
+<contenedor_principal>:
+    canvas:
+        Color:
+            rgba: 1, 1, 1, 1  # Fondo blanco
+        Rectangle:
+            size: self.size
+            pos: self.pos
+    padding: '20dp'
+    spacing: '15dp'
+    orientation: 'vertical'
+
+<imgperfil>:
+    canvas:
+        Color:
+            rgba: 1, 1, 1, 1  # Fondo blanco
+        Rectangle:
+            size: self.size
+            pos: self.pos
+    padding: '10dp'
+    size_hint_y: None
+    height: '120dp'
+    size_hint_x: None
+    width: '120dp'
+    pos_hint: {'x': 0.05, 'top': 0.95}
+
+<Nombre>:
+    canvas:
+        Color:
+            rgba: 1, 1, 1, 1  # Fondo blanco
+        Rectangle:
+            size: self.size
+            pos: self.pos
+    padding: '15dp'
+    spacing: '10dp'
+    size_hint_y: None
+    height: '100dp'
+    cols: 2
+    rows: 2
+    pos_hint: {'x': 0.05, 'top': 0.8}
+
+<sobre_mi>:
+    canvas:
+        Color:
+            rgba: 1, 1, 1, 1  # Fondo blanco
+        Rectangle:
+            size: self.size
+            pos: self.pos
+    padding: '15dp'
+    spacing: '10dp'
+    size_hint_y: None
+    height: '120dp'
+    orientation: 'vertical'
+    pos_hint: {'x': 0.05, 'top': 0.6}
+
+<datos_contacto>:
+    canvas:
+        Color:
+            rgba: 1, 1, 1, 1  # Fondo blanco
+        Rectangle:
+            size: self.size
+            pos: self.pos
+    padding: '15dp'
+    spacing: '10dp'
+    size_hint_y: None
+    height: '120dp'
+    cols: 2
+    rows: 2
+    pos_hint: {'x': 0.05, 'top': 0.4}
+
+<Redes_sociales>:
+    canvas:
+        Color:
+            rgba: 1, 1, 1, 1  # Fondo blanco
+        Rectangle:
+            size: self.size
+            pos: self.pos
+    padding: '15dp'
+    spacing: '10dp'
+    size_hint_y: None
+    height: '120dp'
+    cols: 2
+    rows: 2
+    pos_hint: {'x': 0.05, 'top': 0.2}
+
+<boton_editar_perfil>:
+    background_color: 0.1, 0.3, 0.6, 1  # Azul oscuro como en la imagen
+    color: 1, 1, 1, 1  # Texto blanco
+    font_size: '16sp'
+    bold: True
+    size_hint_y: None
+    height: '45dp'
+    size_hint_x: 0.9  # Botón que abarca casi todo el ancho
+    pos_hint: {'center_x': 0.5, 'top': 0.15}
+    halign: 'center'
+    valign: 'middle'
+    text_size: self.size
+
+<boton_guardar>:
+    background_color: 0.7, 0.2, 0.2, 1  # Rojo como en la imagen
+    color: 1, 1, 1, 1  # Texto blanco
+    font_size: '16sp'
+    bold: True
+    size_hint_y: None
+    height: '45dp'
+    size_hint_x: 0.9  # Botón que abarca casi todo el ancho
+    pos_hint: {'center_x': 0.5, 'top': 0.08}
+    halign: 'center'
+    valign: 'middle'
+    text_size: self.size
+
+# Estilos para Labels
+<Label>:
+    color: 0.2, 0.2, 0.2, 1  # Texto oscuro
+    font_size: '14sp'
+    bold: True
+    size_hint_y: None
+    height: '30dp'
+    halign: 'left'
+    valign: 'middle'
+    text_size: self.size
+    size_hint_x: 0.3  # Labels ocupan 30% del ancho
+
+# Estilos para TextInput
+<TextInput>:
+    background_color: 1, 1, 1, 1  # Fondo blanco
+    foreground_color: 0.1, 0.1, 0.1, 1  # Texto oscuro
+    font_size: '14sp'
+    padding: '8dp'
+    multiline: False
+    size_hint_y: None
+    height: '35dp'
+    size_hint_x: 0.65  # TextInput ocupan 65% del ancho
+
+
